@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TermoIA - Sistema Unificado</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0; padding: 0;
+        }
+        nav {
+            background: #1e3a8a;
+            color: white;
+            padding: 15px;
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        iframe {
+            width: 100%;
+            height: 90vh;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a onclick="cargar('termoIA/index.html')">Chat</a>
+    <a onclick="cargar('termoIA/index.html#teoria')">Teoría</a>
+    <a onclick="cargar('simulador/index.html#procesos')">Procesos</a>
+    <a onclick="cargar('simulador/index.html#transferencia')">Transferencia de Calor</a>
+    <a onclick="cargar('simulador/index.html#dilatacion')">Dilatación</a>
+</nav>
+
+<iframe id="visor" src="termoIA/index.html"></iframe>
+
+<script>
+    function cargar(url) {
+        document.getElementById('visor').src = url;
+    }
+</script>
+
+</body>
+</html>
